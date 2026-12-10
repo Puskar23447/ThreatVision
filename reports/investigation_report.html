@@ -1,0 +1,120 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>ThreatVision Investigation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: #101827;
+                color: #edf2f7;
+                margin: 35px;
+            }
+            h1, h2 { color: #54d6a0; }
+            .card {
+                background: #1d293b;
+                padding: 20px;
+                margin: 15px 0;
+                border-radius: 10px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 12px;
+            }
+            th, td {
+                border: 1px solid #46556b;
+                padding: 10px;
+                text-align: left;
+            }
+            th { background: #26374d; }
+            img { max-width: 100%; margin: 12px 0; }
+            .warning { color: #ffbf69; }
+            footer { color: #aab7c7; margin-top: 30px; }
+        </style>
+    </head>
+    <body>
+        <h1>ThreatVision</h1>
+        <p>Network Threat Detection & Behavioural Anomaly Analysis</p>
+        <p>Generated: 2026-12-10 19:17 UTC</p>
+
+        <div class="card">
+            <h2>Executive Summary</h2>
+            <p>Total packets analysed: <strong>25</strong></p>
+            <p>Rule-based alerts: <strong>1</strong></p>
+            <p>ML entities analysed: <strong>2</strong></p>
+            <p class="warning">This report analyses a synthetic demonstration PCAP.
+            Findings are not evidence of a real-world compromise.</p>
+        </div>
+
+        <div class="card">
+            <h2>Protocol Distribution</h2>
+            <table>
+                <tr><th>Protocol</th><th>Packets</th></tr>
+                <tr><td>TCP</td><td>24</td></tr><tr><td>UDP</td><td>1</td></tr>
+            </table>
+            <img src="protocol_distribution.png" alt="Protocol distribution">
+        </div>
+
+        <div class="card">
+            <h2>Rule-Based Threat Detection</h2>
+            <table>
+                <tr>
+                    <th>Alert</th><th>Source</th><th>Target</th>
+                    <th>Unique Ports</th><th>Risk Score</th><th>Severity</th>
+                </tr>
+                
+        <tr>
+            <td>Possible TCP Port Scan</td>
+            <td>192.168.56.30</td>
+            <td>192.168.56.20</td>
+            <td>21</td>
+            <td>100/100</td>
+            <td>HIGH</td>
+        </tr>
+        
+            </table>
+            <img src="destination_ports.png" alt="Destination port distribution">
+        </div>
+
+        <div class="card">
+            <h2>Machine Learning Anomaly Analysis</h2>
+            <p>Algorithm: Isolation Forest</p>
+            <table>
+                <tr>
+                    <th>Source IP</th><th>Packets</th><th>Unique Ports</th>
+                    <th>Classification</th><th>Anomaly Score</th>
+                </tr>
+                
+        <tr>
+            <td>192.168.56.10</td>
+            <td>4</td>
+            <td>3</td>
+            <td>NORMAL</td>
+            <td>0.0</td>
+        </tr>
+        
+        <tr>
+            <td>192.168.56.30</td>
+            <td>21</td>
+            <td>21</td>
+            <td>NORMAL</td>
+            <td>0.0</td>
+        </tr>
+        
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>Source IP Traffic</h2>
+            <img src="source_ip_traffic.png" alt="Source IP traffic">
+        </div>
+
+        <footer>
+            ThreatVision | Local PCAP Analysis | Synthetic Test Environment
+        </footer>
+    </body>
+    </html>
+    

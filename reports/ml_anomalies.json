@@ -1,0 +1,30 @@
+{
+    "algorithm": "Isolation Forest",
+    "entities_analyzed": 2,
+    "results": [
+        {
+            "source_ip": "192.168.56.10",
+            "packet_count": 4,
+            "tcp_count": 3,
+            "udp_count": 1,
+            "unique_ports": 3,
+            "syn_count": 3,
+            "total_bytes": 233,
+            "anomaly": false,
+            "anomaly_score": 0.0,
+            "classification": "NORMAL"
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "packet_count": 21,
+            "tcp_count": 21,
+            "udp_count": 0,
+            "unique_ports": 21,
+            "syn_count": 21,
+            "total_bytes": 1134,
+            "anomaly": false,
+            "anomaly_score": 0.0,
+            "classification": "NORMAL"
+        }
+    ]
+}

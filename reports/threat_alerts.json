@@ -1,0 +1,12 @@
+[
+    {
+        "alert": "Possible TCP Port Scan",
+        "source_ip": "192.168.56.30",
+        "target_ip": "192.168.56.20",
+        "unique_ports_contacted": 21,
+        "syn_packets": 21,
+        "risk_score": 100,
+        "severity": "HIGH",
+        "reason": "Source contacted 21 distinct TCP destination ports on the same target."
+    }
+]

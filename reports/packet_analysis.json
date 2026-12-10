@@ -1,0 +1,188 @@
+{
+    "total_packets": 25,
+    "protocol_distribution": {
+        "TCP": 24,
+        "UDP": 1
+    },
+    "top_source_ips": {
+        "192.168.56.30": 21,
+        "192.168.56.10": 4
+    },
+    "top_destination_ips": {
+        "192.168.56.20": 25
+    },
+    "destination_ports": {
+        "80": 1,
+        "443": 1,
+        "8080": 1,
+        "53": 1,
+        "20": 1,
+        "21": 1,
+        "22": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "30": 1,
+        "31": 1,
+        "32": 1,
+        "33": 1,
+        "34": 1,
+        "35": 1
+    },
+    "packet_records": [
+        {
+            "source_ip": "192.168.56.10",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 80
+        },
+        {
+            "source_ip": "192.168.56.10",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 443
+        },
+        {
+            "source_ip": "192.168.56.10",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 8080
+        },
+        {
+            "source_ip": "192.168.56.10",
+            "destination_ip": "192.168.56.20",
+            "protocol": "UDP",
+            "destination_port": 53
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 20
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 21
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 22
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 23
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 24
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 25
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 26
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 27
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 28
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 29
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 30
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 31
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 32
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 33
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 34
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 35
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 36
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 37
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 38
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 39
+        },
+        {
+            "source_ip": "192.168.56.30",
+            "destination_ip": "192.168.56.20",
+            "protocol": "TCP",
+            "destination_port": 40
+        }
+    ]
+}
